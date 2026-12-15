@@ -1,6 +1,7 @@
 # 🚖 Uber Trip Analysis & Operations Dashboard (Power BI)
 
 An interactive **Microsoft Power BI** business intelligence solution designed to analyze Uber ride-hailing operations, booking trends, vehicle category performance, revenue metrics, and cancellation insights.
+<img width="599" height="334" alt="9" src="https://github.com/user-attachments/assets/5608c264-3d0e-4a78-a17e-965ea01ed701" />
 
 ---
 
@@ -65,6 +66,7 @@ The source dataset (`Uder Dataset.xlsx`) contains comprehensive ride records cat
 * **Booking & Revenue KPIs:** Track total bookings, gross booking value, completed trips, and average fare per ride.  
 * **Vehicle Tier Breakdown:** Compare demand, revenue contribution, and distance traveled across all 6 vehicle categories.  
 * **Cancellation Analysis:** Identify booking drop-offs, driver vs. customer cancellation rates, and incomplete trip trends.
+<img width="562" height="328" alt="10" src="https://github.com/user-attachments/assets/72e9ef8f-ee1b-449f-9342-9fb31c13b186" />
 
 ---
 
